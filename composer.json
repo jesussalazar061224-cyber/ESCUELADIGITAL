@@ -1,0 +1,8 @@
+{
+  "name": "campus-conecta/plataforma",
+  "description": "Plataforma escolar Campus Conecta",
+  "require": {
+    "php": ">=8.2",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}

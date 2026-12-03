@@ -1,0 +1,7 @@
+config.local.php
+vendor/
+uploads/*
+!uploads/.htaccess
+data/*
+!data/.htaccess
+.DS_Store

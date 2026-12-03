@@ -1,0 +1,2 @@
+# Las entregas solo se descargan a través de api.php (con permisos)
+Require all denied
